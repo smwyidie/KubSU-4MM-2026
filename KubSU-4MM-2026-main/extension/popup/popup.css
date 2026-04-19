@@ -13,11 +13,11 @@ body {
     
     background: linear-gradient(
         to right,
-        #2ecc71 0%,
-        #2ecc71 5%,
-        #ffffff 5%,
-        #ffffff 95%,
-        #2ecc71 95%,
+        #621088 0%,
+        #621088 5%,
+        #9e9696 5%,
+        #79737394 95%,
+        #260574 95%,
     );
     
     display: flex;
@@ -27,12 +27,12 @@ body {
 
 h1 {
     text-align: center;
-    color: #2c3e50;
+    color: #8899aa;
     margin: 0;
     padding: 20px 30px;
-    background-color: rgba(255, 255, 255, 0.95);
+    background-color: rgba(51, 45, 45, 0.95);
     border-radius: 12px;
-    box-shadow: 0 4px 15px rgba(46, 204, 113, 0.3);
+    box-shadow: 0 4px 15px rgba(109, 40, 206, 0.3);
     font-size: 24px;
     font-weight: 600;
     letter-spacing: 0.5px;
@@ -46,6 +46,9 @@ h1:hover {
 }
 */
 
+h1 {
+    animation: fadeIn 0.5s ease-out;
+}
 h1 {
     animation: fadeIn 0.5s ease-out;
 }
